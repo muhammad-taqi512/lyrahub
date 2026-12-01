@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>LyraHub — 51 Game Libraries | .MT & .LYRA Compiler | By Muhammad Taqi</title>
+<meta name="description" content="LyraHub — Build websites with .mt and .lyra files. 51 ready-to-use game libraries. One-click publish. Created by Muhammad Taqi.">
+<meta name="keywords" content="LyraHub, game libraries, web games, HTML games, game development, .mt files, .lyra files, web development, browser games, game compiler, no-code game builder, online game studio, publish games, game templates, JavaScript games, puzzle games, arcade games, coding tools, website builder, Muhammad Taqi">
+<meta name="author" content="Muhammad Taqi">
+<meta name="creator" content="Muhammad Taqi">
+<meta name="publisher" content="LyraHub">
+<meta name="application-name" content="LyraHub">
+<meta name="generator" content="LyraHub">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#05030f">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="LyraHub">
+<meta name="viewport-fit" content="cover">
+<meta name="language" content="English">
+<meta name="content-language" content="en">
+<meta name="rating" content="general">
+<meta name="category" content="Technology, Games, Education">
+<meta name="classification" content="Web game development tools">
+<meta name="copyright" content="© 2026 LyraHub">
+<meta name="distribution" content="global">
+<meta name="revisit-after" content="7 days">
+<meta name="expires" content="never">
+<meta name="url" content="https://lyrahub.oneapp.dev">
+<meta name="identifier-URL" content="https://lyrahub.oneapp.dev">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LyraHub">
+<meta property="og:title" content="LyraHub — 51 Game Libraries">
+<meta property="og:description" content="Build browser games and websites with .mt and .lyra files. Explore 51 ready-to-use game libraries and publish with one click.">
+<meta property="og:url" content="https://lyrahub.oneapp.dev">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:determiner" content="the">
+<meta property="og:updated_time" content="2026-01-01T00:00:00Z">
+<meta property="article:author" content="Muhammad Taqi">
+<meta property="article:publisher" content="LyraHub">
+<meta property="article:section" content="Web Development">
+<meta property="article:tag" content="Game Development">
+<meta property="article:tag" content="HTML Games">
+<meta property="article:tag" content="No-Code Tools">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="LyraHub — 51 Game Libraries">
+<meta name="twitter:description" content="Build browser games with .mt and .lyra files. Browse 51 libraries and publish your projects with one click.">
+<meta name="twitter:site" content="@LyraHub">
+<meta name="twitter:creator" content="@MuhammadTaqi">
+<meta name="twitter:domain" content="lyrahub.oneapp.dev">
+<meta name="twitter:label1" content="Game Libraries">
+<meta name="twitter:data1" content="51 ready-to-use libraries">
+<meta name="twitter:label2" content="Project format">
+<meta name="twitter:data2" content=".mt and .lyra files">
+<meta name="msapplication-TileColor" content="#05030f">
+<meta name="msapplication-navbutton-color" content="#a855f7">
+<meta name="msapplication-starturl" content="/">
+<meta name="msapplication-tooltip" content="Build and publish browser games with LyraHub">
+<meta name="apple-mobile-web-app-orientations" content="portrait">
+<meta name="target" content="all">
+<meta name="coverage" content="Worldwide">
+<meta name="subject" content="Browser game libraries and web development tools">
+<meta name="abstract" content="LyraHub is a browser-based toolkit for creating and publishing games and websites.">
+<meta name="medium" content="website">
+<meta name="page-topic" content="Games and Web Development">
+<meta name="web_author" content="Muhammad Taqi">
+<meta name="reply-to" content="">
+<meta name="owner" content="Muhammad Taqi">
+<meta name="handheldfriendly" content="true">
+<link rel="icon" type="image/png" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3mtgQP4JHRlLPQmEatawfE-lzyg4bYy2MolrVCQPtZw&s">
+
+<style>
+:root{
+  --bg:#05030f;
+  --pink:#ff5fa2;
+  --purple:#a855f7;
+  --blue:#3b82f6;
+  --cyan:#22d3ee;
+  --green:#34d399;
+  --gold:#ffd700;
+  --text:#f0f0ff;
+  --muted:#9a9ac0;
+  --line:rgba(255,255,255,0.08);
+  --card:rgba(255,255,255,0.03);
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--text);min-height:100vh;
+  overflow-x:hidden;line-height:1.6;
+}
+
+/* Aurora BG */
+.aurora{position:fixed;inset:0;z-index:-2;overflow:hidden;background:radial-gradient(ellipse at top,#12082e 0%,#05030f 50%)}
+.aurora::before,.aurora::after{content:'';position:absolute;border-radius:50%;filter:blur(120px);opacity:.5;animation:af 22s ease-in-out infinite}
+.aurora::before{width:700px;height:700px;background:radial-gradient(circle,#a855f7,transparent 70%);top:-250px;left:-150px}
+.aurora::after{width:800px;height:800px;background:radial-gradient(circle,#3b82f6,transparent 70%);bottom:-300px;right:-200px;animation-delay:-11s}
+.aurora-3{position:fixed;width:500px;height:500px;background:radial-gradient(circle,#ff5fa2,transparent 70%);border-radius:50%;filter:blur(120px);opacity:.35;top:50%;left:50%;transform:translate(-50%,-50%);z-index:-2;animation:af 26s ease-in-out infinite reverse}
+@keyframes af{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(80px,-60px) scale(1.1)}66%{transform:translate(-60px,80px) scale(.9)}}
+
+/* Stars */
+.stars{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.star{position:absolute;background:#fff;border-radius:50%;animation:twinkle linear infinite}
+@keyframes twinkle{0%,100%{opacity:.1;transform:scale(.8)}50%{opacity:1;transform:scale(1.2)}}
+
+/* Cursor glow */
+.cursor-glow{position:fixed;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(168,85,247,.12),transparent 70%);pointer-events:none;z-index:0;transform:translate(-50%,-50%);opacity:0;transition:opacity .3s}
+
+/* Navbar */
+.nav{position:fixed;top:0;left:0;right:0;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;z-index:100;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);background:rgba(5,3,15,.6);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.1rem;letter-spacing:1.5px}
+.logo-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--pink),var(--purple),var(--blue));display:flex;align-items:center;justify-content:center;font-size:1.1rem;box-shadow:0 0 25px rgba(168,85,247,.5);animation:lp 3s ease-in-out infinite}
+@keyframes lp{0%,100%{box-shadow:0 0 25px rgba(168,85,247,.5)}50%{box-shadow:0 0 40px rgba(255,95,162,.7)}}
+.logo-text{background:linear-gradient(90deg,#fff,var(--pink),var(--purple),#fff);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shimmer 4s linear infinite}
+@keyframes shimmer{0%{background-position:0% center}100%{background-position:200% center}}
+.nav-links{display:flex;gap:22px;list-style:none}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:.85rem;font-weight:600;transition:.3s;position:relative}
+.nav-links a:hover{color:#fff}
+.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--pink),var(--cyan));border-radius:2px;transform:scaleX(0);transition:transform .3s}
+.nav-links a:hover::after{transform:scaleX(1)}
+.nav-cta{padding:8px 18px;background:linear-gradient(135deg,var(--pink),var(--purple));border-radius:100px;color:#fff;text-decoration:none;font-weight:700;font-size:.82rem;transition:.3s;box-shadow:0 4px 20px rgba(168,85,247,.4)}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(168,85,247,.6)}
+
+/* Hero */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:120px 24px 60px;text-align:center;position:relative;z-index:1}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:8px 18px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:100px;font-size:.78rem;font-weight:600;color:var(--muted);margin-bottom:28px;backdrop-filter:blur(10px);animation:fadeIn 1s ease .2s both}
+.badge-dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green);animation:pulseDot 2s infinite}
+@keyframes pulseDot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.3)}}
+@keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.hero-title{font-size:clamp(2.5rem,8vw,5.5rem);font-weight:900;line-height:1;letter-spacing:-.03em;margin-bottom:24px}
+.hero-title .line{display:block;background:linear-gradient(120deg,#fff 0%,var(--pink) 30%,var(--purple) 60%,var(--cyan) 100%);background-size:300% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:hg 6s ease infinite;filter:drop-shadow(0 0 60px rgba(168,85,247,.4))}
+.hero-title .line:nth-child(2){background:linear-gradient(120deg,var(--cyan) 0%,var(--purple) 40%,var(--pink) 80%,#fff 100%);background-size:300% auto;-webkit-background-clip:text;background-clip:text;animation:hg 6s ease infinite reverse}
+@keyframes hg{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.hero-sub{font-size:clamp(1rem,2vw,1.15rem);color:var(--muted);max-width:680px;margin:0 auto 12px;line-height:1.7;animation:fadeIn 1s ease .4s both}
+.hero-sub strong{color:#fff;font-weight:700}
+.hero-creator{font-size:.88rem;color:var(--muted);margin-bottom:36px;animation:fadeIn 1s ease .55s both}
+.hero-creator span{background:linear-gradient(90deg,var(--pink),var(--gold));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-weight:800;letter-spacing:1px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;animation:fadeIn 1s ease .7s both}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 28px;border-radius:100px;font-weight:700;font-size:.92rem;text-decoration:none;border:none;cursor:pointer;transition:all .3s cubic-bezier(.2,.8,.2,1);position:relative;overflow:hidden;letter-spacing:.3px;font-family:inherit}
+.btn-primary{background:linear-gradient(135deg,var(--pink),var(--purple),var(--blue));background-size:200% auto;color:#fff;box-shadow:0 10px 40px rgba(168,85,247,.4)}
+.btn-primary:hover{background-position:100% center;transform:translateY(-3px) scale(1.02);box-shadow:0 20px 60px rgba(168,85,247,.6)}
+.btn-primary::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.3),transparent);transform:translateX(-100%);transition:transform .6s}
+.btn-primary:hover::before{transform:translateX(100%)}
+.btn-ghost{background:rgba(255,255,255,.05);color:#fff;border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(10px)}
+.btn-ghost:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3);transform:translateY(-3px)}
+
+/* Sections */
+.section{padding:80px 24px;max-width:1280px;margin:0 auto;position:relative;z-index:1}
+.section-label{text-align:center;font-size:.75rem;font-weight:700;letter-spacing:3px;color:var(--muted);margin-bottom:14px;text-transform:uppercase}
+.section-title{text-align:center;font-size:clamp(1.8rem,4.5vw,3rem);font-weight:900;margin-bottom:16px;letter-spacing:-.02em}
+.section-title span{background:linear-gradient(120deg,var(--pink),var(--purple),var(--cyan));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.section-desc{text-align:center;color:var(--muted);max-width:600px;margin:0 auto 50px;font-size:.98rem}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin-bottom:60px}
+.stat{text-align:center;padding:24px 16px;background:var(--card);border:1px solid var(--line);border-radius:18px;backdrop-filter:blur(10px);transition:.3s}
+.stat:hover{background:rgba(255,255,255,.05);border-color:rgba(168,85,247,.3);transform:translateY(-4px)}
+.stat-num{font-size:2.2rem;font-weight:900;background:linear-gradient(120deg,var(--pink),var(--purple));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;line-height:1;margin-bottom:6px}
+.stat-label{font-size:.75rem;color:var(--muted);font-weight:600;letter-spacing:.5px;text-transform:uppercase}
+
+/* Search & Filter */
+.lib-controls{display:flex;flex-direction:column;gap:16px;margin-bottom:36px;align-items:center}
+.lib-search{width:100%;max-width:520px;position:relative}
+.lib-search input{width:100%;padding:14px 20px 14px 48px;border-radius:100px;border:1.5px solid var(--line);background:rgba(20,20,44,.85);color:#fff;font-size:.95rem;outline:none;transition:.3s;backdrop-filter:blur(10px);font-family:inherit}
+.lib-search input:focus{border-color:var(--purple);box-shadow:0 0 0 4px rgba(168,85,247,.15)}
+.lib-search svg{position:absolute;left:18px;top:50%;transform:translateY(-50%);width:18px;height:18px;stroke:var(--muted)}
+.lib-filters{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.cat-btn{padding:8px 16px;border-radius:100px;border:1.5px solid var(--line);background:var(--card);color:var(--muted);font-size:.78rem;font-weight:600;cursor:pointer;transition:.25s;backdrop-filter:blur(8px);font-family:inherit}
+.cat-btn:hover{color:#fff;border-color:var(--purple)}
+.cat-btn.active{background:linear-gradient(135deg,var(--purple),var(--blue));color:#fff;border-color:transparent;font-weight:800;box-shadow:0 4px 20px rgba(168,85,247,.4)}
+
+/* Library Grid */
+.lib-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.lib-card{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:18px;transition:all .3s cubic-bezier(.2,.8,.2,1);position:relative;overflow:hidden;backdrop-filter:blur(10px)}
+.lib-card::before{content:'';position:absolute;inset:0;border-radius:16px;padding:1.5px;background:linear-gradient(135deg,var(--pink),var(--cyan));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:.35s;pointer-events:none}
+.lib-card:hover{transform:translateY(-5px);box-shadow:0 20px 50px rgba(168,85,247,.15)}
+.lib-card:hover::before{opacity:1}
+.lib-card.special{border-color:rgba(255,215,0,.3);background:linear-gradient(135deg,rgba(255,215,0,.05),rgba(168,85,247,.05))}
+.lib-card.special::before{background:linear-gradient(135deg,var(--gold),var(--pink))}
+.lib-head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.lib-emoji{font-size:1.8rem;line-height:1;filter:drop-shadow(0 3px 10px rgba(0,0,0,.4))}
+.lib-titles{flex:1;min-width:0}
+.lib-name{font-size:.92rem;font-weight:800;color:#fff;line-height:1.2;word-break:break-word}
+.lib-key{font-size:.7rem;color:var(--muted);font-family:'Courier New',monospace;margin-top:2px;word-break:break-all}
+.lib-desc{font-size:.78rem;color:var(--muted);line-height:1.5;margin-bottom:10px;min-height:34px}
+.lib-foot{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap}
+.lib-cat{font-size:.65rem;padding:3px 9px;border-radius:100px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;background:rgba(168,85,247,.15);color:var(--purple);border:1px solid rgba(168,85,247,.3)}
+.lib-cat.action{background:rgba(255,95,162,.15);color:var(--pink);border-color:rgba(255,95,162,.3)}
+.lib-cat.puzzle{background:rgba(34,211,238,.15);color:var(--cyan);border-color:rgba(34,211,238,.3)}
+.lib-cat.brain{background:rgba(168,85,247,.15);color:var(--purple);border-color:rgba(168,85,247,.3)}
+.lib-cat.casino{background:rgba(255,215,0,.15);color:var(--gold);border-color:rgba(255,215,0,.3)}
+.lib-cat.card{background:rgba(52,211,153,.15);color:var(--green);border-color:rgba(52,211,153,.3)}
+.lib-cat.word{background:rgba(59,130,246,.15);color:var(--blue);border-color:rgba(59,130,246,.3)}
+.lib-cat.fun{background:rgba(251,146,60,.15);color:#fb923c;border-color:rgba(251,146,60,.3)}
+.lib-cat.ai{background:linear-gradient(135deg,rgba(255,215,0,.2),rgba(255,95,162,.2));color:var(--gold);border-color:rgba(255,215,0,.4);animation:aiGlow 2s infinite alternate}
+@keyframes aiGlow{from{box-shadow:0 0 5px rgba(255,215,0,.3)}to{box-shadow:0 0 15px rgba(255,215,0,.6)}}
+.lib-copy{font-size:.65rem;background:rgba(255,255,255,.08);border:1px solid var(--line);color:#fff;padding:4px 10px;border-radius:100px;cursor:pointer;font-weight:700;transition:.2s;font-family:'Courier New',monospace}
+.lib-copy:hover{background:var(--purple);border-color:var(--purple);transform:scale(1.05)}
+.lib-badge{position:absolute;top:10px;right:10px;font-size:.55rem;background:linear-gradient(135deg,var(--pink),var(--purple));color:#fff;padding:3px 8px;border-radius:100px;font-weight:800;letter-spacing:.5px}
+.empty-msg{grid-column:1/-1;text-align:center;padding:60px 20px;color:var(--muted);font-size:.95rem}
+
+/* Guide Cards (mt/lyra) */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px}
+.guide-card{background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:28px;backdrop-filter:blur(10px);position:relative;overflow:hidden}
+.guide-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--pink),var(--purple),var(--cyan))}
+.guide-icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-bottom:16px;background:linear-gradient(135deg,var(--pink),var(--purple));box-shadow:0 8px 30px rgba(168,85,247,.4)}
+.guide-icon.blue{background:linear-gradient(135deg,var(--blue),var(--cyan));box-shadow:0 8px 30px rgba(59,130,246,.4)}
+.guide-icon.green{background:linear-gradient(135deg,var(--green),var(--cyan));box-shadow:0 8px 30px rgba(52,211,153,.4)}
+.guide-icon.gold{background:linear-gradient(135deg,var(--gold),#f59e0b);box-shadow:0 8px 30px rgba(255,215,0,.4)}
+.guide-card h3{font-size:1.3rem;margin-bottom:8px;color:#fff;font-weight:800}
+.guide-card p{color:var(--muted);font-size:.9rem;margin-bottom:16px;line-height:1.6}
+.code-block{position:relative;background:#08041a;border:1px solid var(--line);border-radius:12px;padding:16px;font-family:'Courier New',monospace;font-size:.82rem;line-height:1.7;color:#e0e0f5;overflow-x:auto;margin-bottom:14px}
+.code-block .kw{color:var(--pink);font-weight:800}
+.code-block .str{color:var(--green)}
+.code-block .cmt{color:#6a6a8a;font-style:italic}
+.code-copy{position:absolute;top:10px;right:10px;background:rgba(255,255,255,.08);border:1px solid var(--line);color:#fff;padding:5px 12px;border-radius:100px;font-size:.7rem;cursor:pointer;font-weight:700;transition:.2s;font-family:inherit}
+.code-copy:hover{background:var(--purple);border-color:var(--purple)}
+.steps{list-style:none;margin-top:10px}
+.steps li{display:flex;gap:12px;align-items:flex-start;padding:8px 0;color:var(--muted);font-size:.88rem;line-height:1.6}
+.steps li .step-num{min-width:24px;height:24px;border-radius:50%;background:linear-gradient(135deg,var(--purple),var(--blue));display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:800;color:#fff;flex-shrink:0;margin-top:2px}
+.steps li b{color:#fff;font-weight:700}
+
+/* Terms */
+.terms{background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:32px;backdrop-filter:blur(10px);max-width:900px;margin:0 auto}
+.terms h3{font-size:1.15rem;color:#fff;margin-bottom:12px;margin-top:24px;display:flex;align-items:center;gap:8px}
+.terms h3:first-child{margin-top:0}
+.terms h3 .t-icon{color:var(--pink);font-size:1rem}
+.terms p,.terms li{color:var(--muted);font-size:.88rem;line-height:1.7;margin-bottom:10px}
+.terms ul{padding-left:22px;margin-bottom:12px}
+.terms ul li{margin-bottom:6px}
+.terms strong{color:#fff}
+.terms .highlight{background:linear-gradient(135deg,rgba(255,95,162,.1),rgba(168,85,247,.1));border-left:3px solid var(--pink);padding:14px 18px;border-radius:8px;margin:16px 0;color:#e0e0f5;font-size:.88rem}
+
+/* Footer */
+footer{padding:60px 24px 40px;text-align:center;border-top:1px solid var(--line);margin-top:60px;position:relative;z-index:1}
+.footer-logo{font-size:1.4rem;font-weight:900;letter-spacing:3px;margin-bottom:14px;background:linear-gradient(90deg,var(--pink),var(--purple),var(--cyan));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.footer-links{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-bottom:18px}
+.footer-links a{color:var(--muted);text-decoration:none;font-size:.85rem;font-weight:600;transition:.2s}
+.footer-links a:hover{color:#fff}
+.footer-creator{font-size:.88rem;color:var(--muted);margin-bottom:6px}
+.footer-creator b{background:linear-gradient(90deg,var(--gold),var(--pink));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:1px}
+.footer-copy{font-size:.72rem;color:#5a5a80;margin-top:14px}
+
+/* Toast */
+.toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%) translateY(100px);background:linear-gradient(135deg,var(--green),var(--cyan));color:#04211f;padding:12px 24px;border-radius:100px;font-weight:800;font-size:.85rem;z-index:9999;box-shadow:0 10px 40px rgba(52,211,153,.5);transition:transform .4s cubic-bezier(.2,.8,.2,1);opacity:0;pointer-events:none}
+.toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:translateY(0)}
+
+/* Responsive */
+@media(max-width:640px){
+  .nav{padding:14px 16px}
+  .nav-links{display:none}
+  .hero{padding:100px 20px 40px}
+  .section{padding:60px 16px}
+  .lib-grid{grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:10px}
+  .lib-card{padding:12px;border-radius:12px}
+  .lib-emoji{font-size:1.4rem}
+  .lib-name{font-size:.78rem}
+  .lib-desc{font-size:.7rem;min-height:30px}
+  .lib-key{font-size:.6rem}
+  .guide-card{padding:22px}
+  .terms{padding:22px}
+  .stat-num{font-size:1.8rem}
+}
+</style>
+</head>
+<body>
+
+<div class="aurora"></div>
+<div class="aurora-3"></div>
+<div class="stars" id="stars"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="logo">
+    <div class="logo-mark">✨</div>
+    <span class="logo-text">LYRAHUB</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#libraries">Libraries</a></li>
+    <li><a href="#mt-guide">.MT</a></li>
+    <li><a href="#lyra-guide">.LYRA</a></li>
+    <li><a href="#publish">Publish</a></li>
+    <li><a href="#terms">Terms</a></li>
+  </ul>
+  <a href="https://lyrahub.oneapp.dev" target="_blank" class="nav-cta">Open Studio →</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-badge">
+    <span class="badge-dot"></span>
+    <span>v1.0 • 51 Libraries • Live</span>
+  </div>
+  <h1 class="hero-title">
+    <span class="line">LYRAHUB</span>
+    <span class="line">51 LIBRARIES</span>
+  </h1>
+  <p class="hero-sub">
+    Build stunning websites with <strong>.mt</strong> and <strong>.lyra</strong> files — no setup, no hosting, no hassle. <strong>One-click publish.</strong> Instant share.
+  </p>
+  <p class="hero-creator">Crafted by <span>MUHAMMAD TAQI</span></p>
+  <div class="hero-actions">
+    <a href="#libraries" class="btn btn-primary">🎮 Browse Libraries</a>
+    <a href="#mt-guide" class="btn btn-ghost">📖 Quick Start</a>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="section" style="padding-top:0">
+  <div class="stats">
+    <div class="stat reveal"><div class="stat-num" data-count="51">0</div><div class="stat-label">Libraries</div></div>
+    <div class="stat reveal"><div class="stat-num" data-count="100">0</div><div class="stat-label">Max Stages</div></div>
+    <div class="stat reveal"><div class="stat-num" data-count="50">0</div><div class="stat-label">Riddles</div></div>
+    <div class="stat reveal"><div class="stat-num" data-count="5">0</div><div class="stat-label">File Types</div></div>
+  </div>
+</section>
+
+<!-- LIBRARIES -->
+<section class="section" id="libraries">
+  <p class="section-label reveal">✦ The Complete Collection ✦</p>
+  <h2 class="section-title reveal">All <span>51 Libraries</span></h2>
+  <p class="section-desc reveal">Search by name, key, or category. Click <b>copy key</b> to use the library name in your <code style="color:var(--purple);font-family:monospace">.mt</code> file.</p>
+
+  <div class="lib-controls reveal">
+    <div class="lib-search">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      <input type="text" id="libSearch" placeholder="Search 51 libraries... (e.g. snake, 2048, riddle)">
+    </div>
+    <div class="lib-filters" id="libFilters">
+      <button class="cat-btn active" data-cat="all">🎯 All</button>
+      <button class="cat-btn" data-cat="puzzle">🧩 Puzzle</button>
+      <button class="cat-btn" data-cat="action">🎯 Action</button>
+      <button class="cat-btn" data-cat="brain">🧠 Brain</button>
+      <button class="cat-btn" data-cat="casino">🎰 Casino</button>
+      <button class="cat-btn" data-cat="card">🃏 Card</button>
+      <button class="cat-btn" data-cat="word">📝 Word</button>
+      <button class="cat-btn" data-cat="fun">😄 Fun</button>
+      <button class="cat-btn" data-cat="ai">🤖 AI</button>
+    </div>
+  </div>
+
+  <div class="lib-grid" id="libGrid"></div>
+</section>
+
+<!-- .MT GUIDE -->
+<section class="section" id="mt-guide">
+  <p class="section-label reveal">✦ Syntax Guide ✦</p>
+  <h2 class="section-title reveal">How to Use <span>.MT Files</span></h2>
+  <p class="section-desc reveal">Write 4 lines. Get a complete HTML game. That's it.</p>
+
+  <div class="guide-grid">
+    <div class="guide-card reveal">
+      <div class="guide-icon">📝</div>
+      <h3>The 4-Line Syntax</h3>
+      <p>Every <code style="color:var(--purple);font-family:monospace">.mt</code> file has exactly 4 lines. Line 1 is always <code style="color:var(--pink)">MT</code>.</p>
+      <div class="code-block">
+        <button class="code-copy" onclick="copyCode(this)">Copy</button>
+<span class="kw">MT</span>
+<span class="str">Flappy_Bird</span>
+<span class="str">My Flappy Game</span>
+<span class="str">Muhammad Taqi</span>
+      </div>
+      <ul class="steps">
+        <li><span class="step-num">1</span><span><b>MT</b> — Fixed keyword (case-insensitive)</span></li>
+        <li><span class="step-num">2</span><span><b>Library Key</b> — e.g. Flappy_Bird, Snake, 2048</span></li>
+        <li><span class="step-num">3</span><span><b>Product Name</b> — becomes the HTML title + page heading</span></li>
+        <li><span class="step-num">4</span><span><b>Creator Name</b> — displayed in the game footer</span></li>
+      </ul>
+    </div>
+
+    <div class="guide-card reveal">
+      <div class="guide-icon blue">⚙️</div>
+      <h3>What Happens on Compile?</h3>
+      <p>When you click <b>Publish</b> or <b>Download ZIP</b>, LyraHub compiles your <code style="color:var(--purple);font-family:monospace">.mt</code> → <code style="color:var(--green);font-family:monospace">My Flappy Game.html</code>.</p>
+      <div class="code-block">
+<span class="cmt">// Compilation output</span>
+My Flappy Game.html  <span class="cmt">← generated</span>
+      </div>
+      <ul class="steps">
+        <li><span class="step-num">✓</span><span><b>Auto-injected:</b> product name & creator in the HTML</span></li>
+        <li><span class="step-num">✓</span><span><b>Ready to play:</b> no build tools, no dependencies</span></li>
+        <li><span class="step-num">✓</span><span><b>Replaces:</b> <code style="color:var(--cyan)">{{PRODUCT_NAME}}</code> and <code style="color:var(--cyan)">{{CREATOR_NAME}}</code> in library template</span></li>
+        <li><span class="step-num">✓</span><span><b>Multiple .mt files</b> — each becomes its own .html page</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- .LYRA GUIDE -->
+<section class="section" id="lyra-guide">
+  <p class="section-label reveal">✦ Syntax Guide ✦</p>
+  <h2 class="section-title reveal">How to Use <span>.LYRA Files</span></h2>
+  <p class="section-desc reveal">Turn a list of links into a beautiful chooser page — automatically.</p>
+
+  <div class="guide-grid">
+    <div class="guide-card reveal">
+      <div class="guide-icon green">🔗</div>
+      <h3>Link List Syntax</h3>
+      <p>Start with <code style="color:var(--pink)">LYRA</code>, add <code style="color:var(--purple)">title = URL</code> pairs, end with <code style="color:var(--pink)">LYRA</code>.</p>
+      <div class="code-block">
+        <button class="code-copy" onclick="copyCode(this)">Copy</button>
+<span class="kw">LYRA</span>
+<span class="str">My Game</span> = mygame.html
+<span class="str">Google</span> = google.com
+<span class="str">GitHub</span> = github.com
+<span class="kw">LYRA</span>
+      </div>
+      <ul class="steps">
+        <li><span class="step-num">1</span><span><b>LYRA</b> — opening marker (case-insensitive)</span></li>
+        <li><span class="step-num">2</span><span><b>title = URL</b> — one entry per line</span></li>
+        <li><span class="step-num">3</span><span><b>URL auto-fixed:</b> <code style="color:var(--cyan)">google.com</code> → <code style="color:var(--green)">https://google.com</code></span></li>
+        <li><span class="step-num">4</span><span><b>LYRA</b> — closing marker</span></li>
+      </ul>
+    </div>
+
+    <div class="guide-card reveal">
+      <div class="guide-icon gold">✨</div>
+      <h3>Generated Link Page</h3>
+      <p>Your <code style="color:var(--purple);font-family:monospace">links.lyra</code> becomes <code style="color:var(--green);font-family:monospace">links.html</code> — a dark-themed landing page with:</p>
+      <ul class="steps">
+        <li><span class="step-num">▸</span><span><b>Dropdown menu</b> to jump to any link</span></li>
+        <li><span class="step-num">▸</span><span><b>Clickable buttons</b> for every link</span></li>
+        <li><span class="step-num">▸</span><span><b>Opens in new tab</b> with <code>rel="noopener"</code></span></li>
+        <li><span class="step-num">▸</span><span><b>Fully responsive</b> on mobile & desktop</span></li>
+      </ul>
+      <div class="highlight" style="margin-top:16px;background:rgba(34,211,238,.08);border-left:3px solid var(--cyan);padding:12px 16px;border-radius:8px;color:#e0e0f5;font-size:.85rem">
+        💡 <b>Pro tip:</b> Use <code style="color:var(--purple);font-family:monospace">.lyra</code> to build an arcade chooser — one link per game, all in a single file!
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PUBLISH -->
+<section class="section" id="publish">
+  <p class="section-label reveal">✦ Deployment ✦</p>
+  <h2 class="section-title reveal">Publish & <span>Download</span></h2>
+  <p class="section-desc reveal">Two ways to ship your project — instant share or full ZIP export.</p>
+
+  <div class="guide-grid">
+    <div class="guide-card reveal">
+      <div class="guide-icon">⚡</div>
+      <h3>1-Click Publish</h3>
+      <p>Packs your <b>entire project</b> (compiled files included) into a URL hash — no server, no storage.</p>
+      <ul class="steps">
+        <li><span class="step-num">1</span><span>Click <b>⚡ 1-Click Publish</b> in the header</span></li>
+        <li><span class="step-num">2</span><span>URL gets generated: <code style="color:var(--cyan);font-size:.75rem">view.html#code=z1.xxx...</code></span></li>
+        <li><span class="step-num">3</span><span>Click <b>Copy Link</b> and share anywhere</span></li>
+        <li><span class="step-num">4</span><span>Recipient opens link → **live site loads instantly** ✨</span></li>
+      </ul>
+      <div class="highlight" style="margin-top:14px;background:rgba(52,211,153,.08);border-left:3px solid var(--green);padding:12px 16px;border-radius:8px;color:#e0e0f5;font-size:.83rem">
+        ✓ No server &nbsp; ✓ No database &nbsp; ✓ URL-compressed &nbsp; ✓ Works offline
+      </div>
+    </div>
+
+    <div class="guide-card reveal">
+      <div class="guide-icon blue">📦</div>
+      <h3>Download ZIP</h3>
+      <p>Get a complete project folder with compiled HTML files — ready to upload anywhere.</p>
+      <ul class="steps">
+        <li><span class="step-num">1</span><span>Click <b>⬇ Download ZIP</b> in the header</span></li>
+        <li><span class="step-num">2</span><span>ZIP contains: <b>all .html, .css, .js files</b> + <b>CNAME</b></span></li>
+        <li><span class="step-num">3</span><span>Upload to <b>GitHub Pages</b>, <b>Netlify</b>, <b>Vercel</b>, or any host</span></li>
+        <li><span class="step-num">4</span><span>CNAME file auto-configures your custom subdomain</span></li>
+      </ul>
+      <div class="highlight" style="margin-top:14px;background:rgba(59,130,246,.08);border-left:3px solid var(--blue);padding:12px 16px;border-radius:8px;color:#e0e0f5;font-size:.83rem">
+        ✓ Raw <code style="color:var(--purple);font-family:monospace">.mt</code> & <code style="color:var(--purple);font-family:monospace">.lyra</code> excluded &nbsp; ✓ Only deploy-ready output
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TERMS -->
+<section class="section" id="terms">
+  <p class="section-label reveal">✦ Legal ✦</p>
+  <h2 class="section-title reveal">Terms & <span>Conditions</span></h2>
+  <p class="section-desc reveal">Please read before using LyraHub. By using this service, you agree to these terms.</p>
+
+  <div class="terms reveal">
+    <h3><span class="t-icon">📋</span> 1. Acceptance of Terms</h3>
+    <p>By accessing or using <strong>LyraHub</strong> (accessible at <strong>lyrahub.oneapp.dev</strong>), you agree to be bound by these Terms & Conditions. If you do not agree, please do not use the service.</p>
+
+    <h3><span class="t-icon">✨</span> 2. What LyraHub Provides</h3>
+    <p>LyraHub is a free, browser-based tool that allows you to:</p>
+    <ul>
+      <li>Write <code style="color:var(--purple);font-family:monospace">.mt</code> files to generate complete HTML games/pages</li>
+      <li>Write <code style="color:var(--lyra);font-family:monospace">.lyra</code> files to generate link-list landing pages</li>
+      <li>Compile and preview your project instantly in the browser</li>
+      <li>Download compiled files as a ZIP archive</li>
+      <li>Share projects via a self-contained URL hash</li>
+    </ul>
+
+    <h3><span class="t-icon">👤</span> 3. Your Content & Responsibility</h3>
+    <p>You are <strong>solely responsible</strong> for all content you create, publish, or share using LyraHub. This includes all text, code, links, and files you upload or generate.</p>
+    <p>You agree <strong>not</strong> to use LyraHub for:</p>
+    <ul>
+      <li>Illegal activities or content that violates local, national, or international law</li>
+      <li>Distribution of malware, viruses, or harmful code</li>
+      <li>Harassment, hate speech, or discriminatory content</li>
+      <li>Phishing, scams, or deceptive practices</li>
+      <li>Copyright or trademark infringement</li>
+      <li>Adult or explicit content intended for minors</li>
+      <li>Spam, unsolicited bulk messaging, or bot activity</li>
+    </ul>
+
+    <h3><span class="t-icon">💾</span> 4. Data & Privacy</h3>
+    <p>LyraHub is a <strong>client-side only</strong> application:</p>
+    <ul>
+      <li>Your files are <strong>stored in your browser's localStorage</strong> — never on our servers</li>
+      <li>Your published projects are <strong>encoded in the URL hash</strong> — not stored anywhere</li>
+      <li>We do <strong>not</strong> collect analytics, cookies, or personal data</li>
+      <li>If you clear your browser data, your drafts will be lost</li>
+      <li>Always <b>download a ZIP backup</b> of important projects</li>
+    </ul>
+
+    <h3><span class="t-icon">⚖️</span> 5. Intellectual Property</h3>
+    <p>The 51 built-in game libraries, the .mt/.lyra compiler, and the LyraHub interface are the intellectual property of <strong>Muhammad Taqi</strong>. You may use them freely to build and publish your own projects, but you may not:</p>
+    <ul>
+      <li>Resell, redistribute, or sublicense the libraries as your own product</li>
+      <li>Remove creator credits or copyright notices</li>
+      <li>Use the libraries to build a competing compiler product</li>
+    </ul>
+    <p>Projects you create with LyraHub <strong>belong to you</strong> — you can publish, sell, or share them freely.</p>
+
+    <h3><span class="t-icon">🚫</span> 6. No Warranty</h3>
+    <p>LyraHub is provided <strong>"as is"</strong> without any warranty, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, or non-infringement. Use at your own risk.</p>
+
+    <h3><span class="t-icon">🛡️</span> 7. Limitation of Liability</h3>
+    <p>Muhammad Taqi and LyraHub shall <strong>not be liable</strong> for any direct, indirect, incidental, special, or consequential damages arising from your use of this service, including but not limited to:</p>
+    <ul>
+      <li>Loss of data, files, or projects</li>
+      <li>Unauthorized access to your projects</li>
+      <li>Downtime, bugs, or browser incompatibilities</li>
+      <li>Misuse of published URLs</li>
+    </ul>
+
+    <h3><span class="t-icon">🔄</span> 8. Modifications & Availability</h3>
+    <p>We reserve the right to modify, update, or discontinue any part of LyraHub at any time without notice. This includes adding or removing libraries, changing syntax rules, or updating the interface. Continued use after changes constitutes acceptance.</p>
+
+    <h3><span class="t-icon">🔗</span> 9. Third-Party Links</h3>
+    <p>LyraHub allows you to include external URLs in <code style="color:var(--purple);font-family:monospace">.lyra</code> files. We are not responsible for the content, safety, or privacy practices of any third-party website you link to.</p>
+
+    <h3><span class="t-icon">🌐</span> 10. Governing Terms</h3>
+    <p>These terms are governed by the principles of fair use and open-source practice. Any disputes will be resolved amicably through direct communication. For questions or concerns, please contact the creator through the official channels.</p>
+
+    <h3><span class="t-icon">✅</span> 11. Final Note</h3>
+    <div class="highlight">
+      <strong>LyraHub is free to use, forever.</strong> It was built to make web creation accessible to everyone — no coding degree required, just 4 lines of text. Please use it responsibly, respect others, and enjoy building! 🚀
+    </div>
+    <p style="text-align:right;margin-top:16px;color:var(--muted);font-size:.85rem;font-style:italic">Last updated: 2026 — By <b style="color:#fff">Muhammad Taqi</b></p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">LYRAHUB</div>
+  <div class="footer-links">
+    <a href="https://lyrahub.oneapp.dev" target="_blank">Studio</a>
+    <a href="#libraries">Libraries</a>
+    <a href="#mt-guide">.MT Guide</a>
+    <a href="#lyra-guide">.LYRA Guide</a>
+    <a href="#terms">Terms</a>
+  </div>
+  <p class="footer-creator">Created with ❤️ by <b>MUHAMMAD TAQI</b></p>
+  <p class="footer-copy">© 2026 LyraHub. 51 libraries. Unlimited possibilities.</p>
+</footer>
+
+<!-- Toast -->
+<div class="toast" id="toast">Copied!</div>
+
+<script>
+/* ================= STARS ================= */
+(function(){
+  const el = document.getElementById('stars');
+  for(let i=0;i<80;i++){
+    const s = document.createElement('div');
+    s.className = 'star';
+    const size = Math.random()*2 + 1;
+    s.style.width = size+'px';
+    s.style.height = size+'px';
+    s.style.left = Math.random()*100+'%';
+    s.style.top = Math.random()*100+'%';
+    s.style.animationDuration = (Math.random()*3+2)+'s';
+    s.style.animationDelay = (Math.random()*3)+'s';
+    el.appendChild(s);
+  }
+})();
+
+/* ================= CURSOR GLOW ================= */
+(function(){
+  const g = document.getElementById('cursorGlow');
+  let mx=0,my=0,cx=0,cy=0;
+  document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;g.style.opacity='1'});
+  document.addEventListener('mouseleave',()=>{g.style.opacity='0'});
+  function animate(){
+    cx += (mx-cx)*0.1;
+    cy += (my-cy)*0.1;
+    g.style.left = cx+'px';
+    g.style.top = cy+'px';
+    requestAnimationFrame(animate);
+  }
+  animate();
+})();
+
+/* ================= 51 LIBRARY DATA ================= */
+const LIBRARIES = [
+  {id:1, key:'Tic_Tac_Toe', name:'Tic Tac Toe', emoji:'❌⭕', cat:'puzzle', desc:'Classic X vs O game with AI opponent.'},
+  {id:2, key:'Snake', name:'Snake', emoji:'🐍', cat:'action', desc:'Eat food, grow longer, don\'t hit walls.'},
+  {id:3, key:'Memory_Match', name:'Memory Match', emoji:'🧠', cat:'puzzle', desc:'Flip cards to find matching pairs.'},
+  {id:4, key:'Rock_Paper_Scissors', name:'Rock Paper Scissors', emoji:'✂️', cat:'fun', desc:'Play classic RPS against the AI.'},
+  {id:5, key:'Number_Guess', name:'Number Guess', emoji:'🔢', cat:'brain', desc:'Guess a number between 1 and 100.'},
+  {id:6, key:'Whack_a_Mole', name:'Whack-a-Mole', emoji:'🔨', cat:'action', desc:'Tap moles fast before time runs out.'},
+  {id:7, key:'Simon_Says', name:'Simon Says', emoji:'🎵', cat:'brain', desc:'Repeat the color sequence.', badge:'100 Lv'},
+  {id:8, key:'Word_Scramble', name:'Word Scramble', emoji:'🔤', cat:'word', desc:'Unscramble the hidden word.'},
+  {id:9, key:'Typing_Speed', name:'Typing Speed', emoji:'⌨️', cat:'brain', desc:'Measure your WPM typing speed.'},
+  {id:10, key:'Math_Quiz', name:'Math Quiz', emoji:'➕', cat:'brain', desc:'Solve math problems quickly.'},
+  {id:11, key:'Coin_Flip', name:'Coin Flip', emoji:'🪙', cat:'casino', desc:'Heads or tails — pure luck.'},
+  {id:12, key:'Dice_Roll', name:'Dice Roll', emoji:'🎲', cat:'casino', desc:'Roll a six-sided dice.'},
+  {id:13, key:'Reaction_Time', name:'Reaction Time', emoji:'⚡', cat:'action', desc:'Test your reflex speed in milliseconds.'},
+  {id:14, key:'Pong', name:'Pong', emoji:'🏓', cat:'action', desc:'Classic paddle vs AI rally game.'},
+  {id:15, key:'Breakout', name:'Breakout', emoji:'🧱', cat:'action', desc:'Smash bricks with a bouncing ball.'},
+  {id:16, key:'Flappy_Bird', name:'Flappy Bird', emoji:'🐦', cat:'action', desc:'Fly through pipes without crashing.', badge:'100 Stg'},
+  {id:17, key:'2048', name:'2048', emoji:'🔢', cat:'puzzle', desc:'Merge tiles to reach 2048.'},
+  {id:18, key:'Space_Shooter', name:'Space Shooter', emoji:'🚀', cat:'action', desc:'Shoot enemies before they crash.'},
+  {id:19, key:'Hangman', name:'Hangman', emoji:'💀', cat:'word', desc:'Guess the word letter by letter.'},
+  {id:20, key:'Connect_Four', name:'Connect Four', emoji:'🔴🟡', cat:'puzzle', desc:'Drop discs to connect four in a row.'},
+  {id:21, key:'Minesweeper', name:'Minesweeper', emoji:'💣', cat:'puzzle', desc:'Clear the board without hitting mines.'},
+  {id:22, key:'Blackjack', name:'Blackjack', emoji:'🃏', cat:'casino', desc:'Beat the dealer to 21 without busting.'},
+  {id:23, key:'Roulette', name:'Roulette', emoji:'🎡', cat:'casino', desc:'Bet red, black, or green and spin.'},
+  {id:24, key:'Slot_Machine', name:'Slot Machine', emoji:'🎰', cat:'casino', desc:'Match three symbols to win.'},
+  {id:25, key:'Bingo', name:'Bingo', emoji:'🎱', cat:'casino', desc:'Complete a row, column, or diagonal.'},
+  {id:26, key:'Color_Match', name:'Color Match', emoji:'🎨', cat:'brain', desc:'Pick the matching color from options.'},
+  {id:27, key:'Click_Counter', name:'Click Counter', emoji:'👆', cat:'fun', desc:'Click as fast as you can in 10s.'},
+  {id:28, key:'Bubble_Pop', name:'Bubble Pop', emoji:'🫧', cat:'action', desc:'Pop floating bubbles for points.'},
+  {id:29, key:'Pattern_Memory', name:'Pattern Memory', emoji:'🧩', cat:'brain', desc:'Remember and repeat growing patterns.', badge:'100 Lv'},
+  {id:30, key:'Speed_Math', name:'Speed Math', emoji:'⏱️', cat:'brain', desc:'Solve math problems in 30 seconds.'},
+  {id:31, key:'Anagram', name:'Anagram', emoji:'📝', cat:'word', desc:'Rearrange letters to find the word.'},
+  {id:32, key:'Wordle_Lite', name:'Wordle Lite', emoji:'🟩', cat:'word', desc:'Guess the 5-letter word in 6 tries.'},
+  {id:33, key:'Card_War', name:'Card War', emoji:'⚔️', cat:'card', desc:'Higher card wins — classic duel.'},
+  {id:34, key:'Maze_Runner', name:'Maze Runner', emoji:'🏃', cat:'action', desc:'Navigate through increasingly hard mazes.', badge:'100 Stg'},
+  {id:35, key:'Catch_Falling', name:'Catch Falling', emoji:'🥅', cat:'action', desc:'Catch apples, avoid the bombs.'},
+  {id:36, key:'Aim_Trainer', name:'Aim Trainer', emoji:'🎯', cat:'action', desc:'Click targets as fast as possible.'},
+  {id:37, key:'Quick_Tap', name:'Quick Tap', emoji:'👆', cat:'fun', desc:'Tap when the circle turns green.'},
+  {id:38, key:'Spin_Wheel', name:'Spin Wheel', emoji:'🎡', cat:'casino', desc:'Spin the wheel for a random prize.'},
+  {id:39, key:'Higher_or_Lower', name:'Higher or Lower', emoji:'📈', cat:'casino', desc:'Predict if the next number is higher.'},
+  {id:40, key:'Trivia_Quiz', name:'Trivia Quiz', emoji:'❓', cat:'brain', desc:'Answer shuffled general knowledge.', badge:'50 Q'},
+  {id:41, key:'Word_Search', name:'Word Search', emoji:'🔍', cat:'word', desc:'Find hidden words in a letter grid.'},
+  {id:42, key:'Sudoku_Lite', name:'Sudoku Lite', emoji:'🧮', cat:'puzzle', desc:'Fill the 9x9 grid without repeats.'},
+  {id:43, key:'Pair_Match', name:'Pair Match', emoji:'👫', cat:'puzzle', desc:'Match animal pairs before time runs out.'},
+  {id:44, key:'Jumpy_Dino', name:'Jumpy Dino', emoji:'🦖', cat:'action', desc:'Jump over obstacles endlessly.', badge:'100 Stg'},
+  {id:45, key:'Ball_Balance', name:'Ball Balance', emoji:'⚖️', cat:'action', desc:'Keep the ball in play across levels.', badge:'100 Lv'},
+  {id:46, key:'Emoji_Riddle', name:'Emoji Riddle', emoji:'🤔', cat:'fun', desc:'Guess the word from emoji clues.', badge:'50 Rdl'},
+  {id:47, key:'Countdown_Game', name:'Countdown Game', emoji:'⏰', cat:'fun', desc:'Stop the timer at exactly zero.'},
+  {id:48, key:'Odd_One_Out', name:'Odd One Out', emoji:'🔎', cat:'brain', desc:'Find the item that doesn\'t belong.'},
+  {id:49, key:'Alphabet_Race', name:'Alphabet Race', emoji:'🏁', cat:'word', desc:'Click letters A to Z in order.'},
+  {id:50, key:'Lucky_Number', name:'Lucky Number', emoji:'🍀', cat:'casino', desc:'Pick 1-10 for a 5x jackpot.'},
+  {id:51, key:'lyragpt', name:'LyraGPT AI', emoji:'🤖', cat:'ai', desc:'AI-powered assistant for your projects.', badge:'AI'}
+];
+
+/* ================= RENDER LIBRARY GRID ================= */
+const libGrid = document.getElementById('libGrid');
+const searchInput = document.getElementById('libSearch');
+const filterBtns = document.querySelectorAll('#libFilters .cat-btn');
+
+let currentCat = 'all';
+let currentSearch = '';
+
+function renderLibraries(){
+  const filtered = LIBRARIES.filter(lib=>{
+    const matchCat = currentCat === 'all' || lib.cat === currentCat;
+    const matchSearch = !currentSearch ||
+      lib.name.toLowerCase().includes(currentSearch) ||
+      lib.key.toLowerCase().includes(currentSearch) ||
+      lib.desc.toLowerCase().includes(currentSearch);
+    return matchCat && matchSearch;
+  });
+
+  if(filtered.length === 0){
+    libGrid.innerHTML = '<div class="empty-msg">😅 No libraries match your search. Try a different keyword.</div>';
+    return;
+  }
+
+  libGrid.innerHTML = filtered.map(lib=>`
+    <div class="lib-card ${lib.cat === 'ai' ? 'special' : ''}">
+      ${lib.badge ? `<span class="lib-badge">${lib.badge}</span>` : ''}
+      <div class="lib-head">
+        <div class="lib-emoji">${lib.emoji}</div>
+        <div class="lib-titles">
+          <div class="lib-name">${lib.name}</div>
+          <div class="lib-key">${lib.key}</div>
+        </div>
+      </div>
+      <div class="lib-desc">${lib.desc}</div>
+      <div class="lib-foot">
+        <span class="lib-cat ${lib.cat}">${lib.cat}</span>
+        <button class="lib-copy" onclick="copyKey('${lib.key}')" title="Copy library key">📋 copy</button>
+      </div>
+    </div>
+  `).join('');
+}
+
+searchInput.addEventListener('input', e=>{
+  currentSearch = e.target.value.toLowerCase().trim();
+  renderLibraries();
+});
+
+filterBtns.forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    filterBtns.forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    currentCat = btn.dataset.cat;
+    renderLibraries();
+  });
+});
+
+renderLibraries();
+
+/* ================= COPY HELPERS ================= */
+function copyKey(key){
+  navigator.clipboard.writeText(key).then(()=>{
+    showToast(`✓ Copied: ${key}`);
+  }).catch(()=>{
+    // Fallback
+    const ta = document.createElement('textarea');
+    ta.value = key;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    ta.remove();
+    showToast(`✓ Copied: ${key}`);
+  });
+}
+
+function copyCode(btn){
+  const block = btn.parentElement;
+  const text = block.innerText.replace('Copy','').trim();
+  navigator.clipboard.writeText(text).then(()=>{
+    showToast('✓ Code copied!');
+  }).catch(()=>{
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    ta.remove();
+    showToast('✓ Code copied!');
+  });
+}
+
+/* ================= TOAST ================= */
+let toastTimer;
+function showToast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=>t.classList.remove('show'), 2200);
+}
+
+/* ================= SCROLL REVEAL ================= */
+(function(){
+  const els = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, {threshold: 0.1});
+  els.forEach((el, i)=>{
+    el.style.transitionDelay = (i % 6 * 0.05) + 's';
+    io.observe(el);
+  });
+})();
+
+/* ================= COUNTER ANIMATION ================= */
+(function(){
+  const nums = document.querySelectorAll('.stat-num');
+  const io = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        const el = e.target;
+        const target = parseInt(el.dataset.count);
+        let cur = 0;
+        const step = Math.max(1, Math.floor(target / 40));
+        const iv = setInterval(()=>{
+          cur += step;
+          if(cur >= target){ cur = target; clearInterval(iv); }
+          el.textContent = cur;
+        }, 30);
+        io.unobserve(el);
+      }
+    });
+  }, {threshold: 0.5});
+  nums.forEach(n=>io.observe(n));
+})();
+
+/* ================= SMOOTH SCROLL ================= */
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click', e=>{
+    const id = a.getAttribute('href');
+    if(id.length > 1){
+      const target = document.querySelector(id);
+      if(target){
+        e.preventDefault();
+        target.scrollIntoView({behavior:'smooth', block:'start'});
+      }
+    }
+  });
+});
+</script>
+</body>
+</html>
